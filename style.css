@@ -941,7 +941,7 @@ body {
 .project-card:hover {
 
     transform:
-        translateY(-10px);
+        translateY(-2px);
 
     border-color:
         #2563eb;
@@ -1044,7 +1044,20 @@ body {
     cursor: default;
 }
 
+.project-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
 
+.project-links .primary-btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 12px 10px;
+    font-size: 13px;
+}
 /* ================= CURRÍCULO ================= */
 
 .curriculo-box {

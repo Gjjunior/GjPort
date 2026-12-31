@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Projetos SQL </title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header class="header">
+        <button class="logo" onclick="window.location.href='index.html#home'">Gilmar<span>.</span></button>
+        <nav class="nav">
+            <button onclick="window.location.href='index.html#home'">Home</button>
+            <button onclick="window.location.href='index.html#sobre'">Sobre</button>
+            <button onclick="window.location.href='index.html#projetos'" class="active">Projetos</button>
+            <button onclick="window.location.href='index.html#habilidades'">Habilidades</button>
+            <button onclick="window.location.href='index.html#contato'">Contato</button>
+        </nav>
+        <button class="btn-tema" id="btnTema" aria-label="Alterar tema">💡</button>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL SQL -->
+    <main class="app">
+        <section class="screen active" style="display: block !important;">
+            <div style="max-width: 900px; margin: 0 auto;">
+
+                <!-- CABEÇALHO DA PÁGINA -->
+                <div class="screen-header">
+                    <span>Banco de Dados SQL</span>
+                    <h1>Projetos SQL</h1>
+                    <p>
+                        Aqui compartilho alguns projetos que desenvolvi utilizando SQL, realizando o curso pela UDEMY do André Iacono. 
+                        Esses projetos demonstram minha capacidade de criar consultas eficientes, manipular dados e gerar relatórios significativos.
+                    </p>
+                </div>
+
+                <!-- certificação -->
+                <div class="certification">
+                    <h2>Certificação</h2>
+                    <p>
+                        Certificado de conclusão do curso de SQL pela UDEMY do André Iacono.
+                    </p>
+                </div>
+
+                <div class="project-card cert-card" style="margin-bottom: 30px;">
+                    <span class="project-type">CERTIFICAÇÃO UDEMY</span>
+                    <h2 style="margin: 8px 0 10px; font-size: 1.4rem;">SQL</h2>
+                    <p style="color: #94a3b8; line-height: 1.4; margin-bottom: 15px; font-size: 0.9rem;">
+                        Curso realizado com foco em desenvolvimento da linguagem SQL e conceitos fundamentais.
+                    </p>
+                    <a
+                        href="pastaSQL/CertificadoSQL.pdf"
+                        target="_blank"
+                        class="primary-btn"
+                    >
+                        Visualizar certificado PDF
+                    </a>
+                </div>
+
+                <!-- SEÇÃO 02: PROJETOS -->
+                <div class="section-title">
+                    <span> PROJETOS</span>
+                    <h2>Projetos SQL</h2>
+                </div>
+
+            <div class="projects-grid" style="grid-template-columns: 360px; margin-bottom: 60px;">                 
+                   <article class="project-card">
+                        <span class="project-number">01</span>
+                        <span class="project-type">Documentação de aprendizado</span>
+                        <img src="pastaSQL/Projetos/Portfolio_Estudos_SQL_Sakila_page-0001.jpg" 
+                             alt="Projeto SQL tech_store_db" class="project-image">
+
+                        <div class="project-links">     
+                            <a href="pastaSQL/Projetos/Portfolio_Estudos_SQL_Sakila.pdf" target="_blank" class="primary-btn">
+                                Visualizar documentação PDF
+                            </a>
+                        </div>
+                   </article>
+                </div>
+
+            <div class="project-grid" style="grid-template-columns: 360px; margin-bottom: 60px;">
+                <article class="project-card">
+                    <span class="project-number">02</span>
+                    <span class="project-type">Prática em sql</span>
+                    <img src="pastaSQL/ImagensSQL/print.jpeg" 
+                         alt="Projeto SQL tech_store_db" class="project-image">
+
+                    <div class="project-links">
+                            <a href="https://github.com/Gjjunior/SQL-tech_store_db/tree/master/tech-storeDB" target="_blank" class="primary-btn">
+                                Visualizar projeto no GITHUB
+                            </a>
+                        </div>
+                    </article>
+            </div>
+
+            </div style="margin-top: 40px;">
+               <a href="index.html#home" class="secondary-btn" style="margin-top: 40px;">← Voltar para a página inicial</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Gilmar Santos. Todos os direitos reservados.</p>
+        <button class="back-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Voltar ao topo</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</body>
+</html>
